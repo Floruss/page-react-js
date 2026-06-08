@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Le Carnet Gourmand</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- EN-TÊTE -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <span class="logo" aria-label="Logo Le Carnet Gourmand">🍽️</span>
+      <div>
+        <p class="site-name">Le Carnet Gourmand</p>
+        <p class="site-sub">Avis des lecteurs</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTENU PRINCIPAL -->
+  <main class="container main-grid">
+
+    <!-- COLONNE GAUCHE : recette -->
+    <article class="card recipe-card">
+
+      <h1 class="recipe-title">Pâtes crémeuses au citron</h1>
+      <p class="recipe-intro">
+        Laissez votre avis sur cette recette grâce au formulaire ci-contre. 
+      </p>
+
+      <div class="recipe-zone">
+        <h2>Ingrédients</h2>
+        <ul>
+          <li>Pâtes</li>
+          <li>Crème</li>
+          <li>Citron</li>
+          <li>Parmesan</li>
+        </ul>
+        <h2>Préparation</h2>
+        <ol>
+          <li>Cuire les pâtes.</li>
+          <li>Mélanger la crème et le citron.</li>
+          <li>Ajouter le parmesan.</li>
+        </ol>
+      </div>
+    </article>
+
+    <!-- COLONNE DROITE : commentaires -->
+    <section class="card comments-card">
+      <h2 class="section-title">Laisser un commentaire</h2>
+
+      <!-- Formulaire -->
+      <form id="comment-form" novalidate>
+
+        <div class="field-group">
+          <label for="input-name">Votre nom</label>
+          <input
+            type="text"
+            id="input-name"
+            class="field"
+            placeholder="Ex : Léa"
+            autocomplete="off"
+          />
+          <span class="field-hint">Minimum 2 caractères</span>
+        </div>
+
+        <div class="field-group">
+          <label for="input-comment">Votre commentaire</label>
+          <textarea
+            id="input-comment"
+            class="field"
+            rows="4"
+            placeholder="Votre avis sur la recette…"
+          ></textarea>
+          <span class="field-hint">Minimum 10 caractères</span>
+        </div>
+
+        <div id="error-msg" class="error-msg" role="alert" aria-live="polite"></div>
+
+        <button type="submit" id="btn-publish" class="btn-publish">Publier</button>
+      </form>
+
+      <!-- Liste des commentaires -->
+      <div class="comments-section">
+        <h2 class="section-title" style="margin-top: 28px;">Commentaires</h2>
+        <div id="comments-list" class="comments-list"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- PIED DE PAGE -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>Devoir JavaScript · Frontend</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
